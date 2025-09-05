@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Niny's Web 🌟</title>
+<link rel="stylesheet" href="one.css">
+</head>
+<body>
+<header>
+<h1>Niny's Web 🌟</h1>
+<small>Safe • Fun • Teens</small>
+</header>
+
+<div class="container">
+
+<!-- Authentication -->
+<div id="auth-card">
+<h2>Sign Up / Login</h2>
+<input type="text" id="username" placeholder="Username">
+<input type="email" id="email" placeholder="Email">
+<input type="tel" id="phone" placeholder="Phone (optional)">
+<input type="password" id="password" placeholder="Password">
+<button onclick="signup()">Sign Up</button>
+<button onclick="login()">Login</button>
+<p id="auth-error"></p>
+</div>
+
+<!-- Profile -->
+<div id="profile-card" style="display:none;">
+<div class="profile-header">
+<h2 id="profile-name">Username</h2>
+<span id="verified-badge"></span>
+<button onclick="logout()">Logout</button>
+</div>
+<p id="profile-bio">Bio goes here</p>
+<textarea id="bio-input" placeholder="Update your bio"></textarea>
+<button onclick="updateBio()">Update Bio</button>
+<input type="file" id="profile-pic-file" accept="image/*">
+<button onclick="updateProfilePic()">Upload Profile Picture</button>
+<p>Followers: <span id="followers-count">0</span> | Following: <span id="following-count">0</span></p>
+</div>
+
+<!-- Users List / Follow -->
+<div id="users-list" style="display:none;">
+<h2>Other Users</h2>
+<div id="users-container"></div>
+</div>
+
+<!-- Upload Video -->
+<div id="upload-card" style="display:none;">
+<h2>Upload a Video</h2>
+<input type="text" id="video-title" placeholder="Video title">
+<input type="file" id="video-file" accept="video/mp4,video/webm">
+<button onclick="uploadVideo()">Upload</button>
+<p id="video-error"></p>
+</div>
+
+<!-- Feed -->
+<div id="feed-card" style="display:none;">
+<h2>FunTok Feed</h2>
+<div id="feed-container"></div>
+</div>
+
+<!-- Admin Panel -->
+<div id="admin-panel" style="display:none;">
+<h2>Admin Panel</h2>
+<h3>Users</h3>
+<div id="users-list-admin"></div>
+<h3>Flagged Videos</h3>
+<div id="flagged-videos-list"></div>
+</div>
+
+</div>
+
+<!-- Bouncing ghost -->
+<div id="bouncing-ghost">👻</div>
+
+<script src="one.js"></script>
+</body>
+</html>
